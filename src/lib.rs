@@ -71,6 +71,7 @@
 mod adam7;
 pub mod chunk;
 mod common;
+mod crc;
 mod decoder;
 mod encoder;
 mod filter;
@@ -84,6 +85,7 @@ pub use crate::adam7::{
 
 pub use crate::adam7::{Adam7Info, Adam7Variant};
 pub use crate::common::*;
+pub use crate::crc::Crc32;
 pub use crate::decoder::stream::{DecodeOptions, Decoded, DecodingError, StreamingDecoder};
 pub use crate::decoder::{Decoder, InterlaceInfo, InterlacedRow, Limits, OutputInfo, Reader};
 pub use crate::decoder::{UnfilterBuf, UnfilterRegion};

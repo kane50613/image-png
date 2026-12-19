@@ -3,8 +3,8 @@ use io::{Read, Write};
 use ops::{Deref, DerefMut};
 use std::{borrow, error, fmt, io, mem, ops, result};
 
+use crate::crc::Crc32;
 use flate2::write::ZlibEncoder;
-use flate2::Crc as Crc32;
 
 use crate::chunk::{self, ChunkType};
 use crate::common::{

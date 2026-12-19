@@ -4,7 +4,7 @@ use std::fmt;
 use std::io;
 use std::{borrow::Cow, cmp::min};
 
-use flate2::Crc as Crc32;
+use crate::crc::Crc32;
 
 use super::zlib::UnfilterBuf;
 use super::zlib::ZlibStream;
